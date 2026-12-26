@@ -46,6 +46,16 @@
   .faq p{color:var(--muted);font-size:15px}
   .final{text-align:center}
   .final h2{margin-bottom:10px}
+  .calc{max-width:680px;margin:0 auto;background:#fff;border:2px solid #e5ece8;border-radius:12px;padding:28px;text-align:left}
+  .calc label{display:block;font-weight:700;font-size:15px;margin:18px 0 6px}
+  .calc label:first-child{margin-top:0}
+  .calc input[type=number]{width:100%;font-size:18px;padding:10px 12px;border:1px solid #c9d4cc;border-radius:8px}
+  .calc input[type=range]{width:100%;accent-color:var(--accent)}
+  .calc .val{color:var(--accent);font-weight:800}
+  .calc .out{background:var(--soft);border-radius:10px;padding:18px;margin-top:22px}
+  .calc .out p{font-size:16px;margin:6px 0}
+  .calc .out .big{font-size:21px;font-weight:800;color:var(--ink)}
+  .calc .fine{font-size:13px;color:var(--muted);margin-top:12px}
   footer{padding:28px 0;border-top:1px solid #e5ece8;text-align:center;color:var(--muted);font-size:14px}
   @media(max-width:640px){.hero h1{font-size:31px}}
 </style>
@@ -113,6 +123,27 @@
   </div>
 </section>
 
+<section>
+  <div class="wrap">
+    <h2>Run your own numbers</h2>
+    <p class="sub">Three numbers, plain math. This is what slow follow-up is costing you — and what even a small recovery is worth.</p>
+    <div class="calc">
+      <label for="q">Quotes you send in a month</label>
+      <input type="number" id="q" value="30" min="0" step="1">
+      <label for="v">What one average job is worth ($)</label>
+      <input type="number" id="v" value="8000" min="0" step="100">
+      <label for="c">Quotes that never get a proper follow-up: <span class="val" id="cv">50%</span></label>
+      <input type="range" id="c" value="50" min="0" max="100" step="5">
+      <div class="out">
+        <p>Quotes going cold every month: <span class="big" id="cold">$0</span></p>
+        <p>If we revive just <strong>1 in 10</strong> of them: <span class="big" id="rev">$0</span> a month — <span class="big" id="revy">$0</span> a year.</p>
+        <p id="payline">Our system is $2,500 a month. It pays for itself if it recovers less than one average job a month.</p>
+      </div>
+      <p class="fine">This is plain math using your numbers, not a promise. On the fit call, we run it with your real ones — and if it doesn’t pay for itself in your business, we’ll tell you.</p>
+    </div>
+  </div>
+</section>
+
 <section class="soft final">
   <div class="wrap">
     <h2>Find out what your cold quotes are worth</h2>
@@ -125,5 +156,31 @@
 <footer>
   <div class="wrap">Follow-Up First · Based in Ontario, serving businesses across Canada · info@followupfirst.ca · (226) 773-3404</div>
 </footer>
+<script>
+(function(){
+  var q=document.getElementById('q'),v=document.getElementById('v'),c=document.getElementById('c'),
+      cv=document.getElementById('cv'),cold=document.getElementById('cold'),
+      rev=document.getElementById('rev'),revy=document.getElementById('revy'),
+      pay=document.getElementById('payline');
+  function fmt(n){return '$'+Math.round(n).toLocaleString('en-CA');}
+  function run(){
+    var quotes=parseFloat(q.value)||0, val=parseFloat(v.value)||0, pct=parseFloat(c.value)||0;
+    cv.textContent=pct+'%';
+    var coldVal=quotes*val*(pct/100);
+    var revived=coldVal*0.10;
+    cold.textContent=fmt(coldVal);
+    rev.textContent=fmt(revived);
+    revy.textContent=fmt(revived*12);
+    if(val>0){
+      var jobs=2500/val;
+      pay.textContent = jobs<1
+        ? 'Our system is $2,500 a month. It pays for itself if it recovers less than one average job a month.'
+        : 'Our system is $2,500 a month. It pays for itself if it recovers about '+jobs.toFixed(1)+' average jobs a month.';
+    }
+  }
+  [q,v,c].forEach(function(el){el.addEventListener('input',run);});
+  run();
+})();
+</script>
 </body>
 </html>
