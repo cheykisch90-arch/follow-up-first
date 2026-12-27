@@ -3,130 +3,156 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Follow-Up First — We Turn Your Missed Calls and Cold Quotes Into Booked Jobs</title>
-<meta name="description" content="Follow-Up First is a revenue recovery agency for roofing, HVAC, plumbing, dental and med spa businesses across Canada. We install a 24/7 follow-up system: instant lead response, quote chasing, and old-quote reactivation. One recovered job pays for it many times over.">
+<title>Follow-Up First — Revenue Recovery for Roofing, HVAC & Plumbing Companies</title>
+<meta name="description" content="Follow-Up First is a revenue recovery agency for roofing, HVAC and plumbing companies across Canada. We install and operate a 24/7 follow-up system: instant lead response, missed-call text-back, quote follow-up and old-quote reactivation.">
 <style>
-  :root{--ink:#0f1c2e;--accent:#0e7a3d;--accent2:#f2b705;--bg:#ffffff;--soft:#f4f7f5;--muted:#5a6b7a}
+  :root{--ink:#101c2c;--body:#33404f;--muted:#68788a;--accent:#14508c;--line:#e2e6ea;--soft:#f7f8f9;--white:#fff}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.55;background:var(--bg)}
-  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
-  header{padding:18px 0;border-bottom:1px solid #e5ece8;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-weight:800;font-size:22px;letter-spacing:.2px}
+  body{font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;color:var(--body);line-height:1.6;background:var(--white);font-size:16px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  .header-in{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+  .logo{font-weight:700;font-size:20px;color:var(--ink);letter-spacing:.2px}
   .logo span{color:var(--accent)}
-  .cta-btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:12px 22px;border-radius:8px;text-decoration:none}
-  .cta-btn:hover{opacity:.92}
-  .hero{padding:64px 0 48px;text-align:center}
-  .hero h1{font-size:42px;line-height:1.15;margin-bottom:18px}
-  .hero h1 em{color:var(--accent);font-style:normal}
-  .hero p{font-size:19px;color:var(--muted);max-width:720px;margin:0 auto 28px}
-  .hero .note{font-size:14px;color:var(--muted);margin-top:12px}
-  .strip{background:var(--ink);color:#fff;padding:16px 0;text-align:center;font-size:16px}
-  .strip strong{color:var(--accent2)}
-  section{padding:52px 0}
+  nav{display:flex;gap:28px;align-items:center}
+  nav a{color:var(--body);text-decoration:none;font-size:14.5px}
+  nav a:hover{color:var(--accent)}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;font-size:15px;padding:11px 22px;border-radius:4px;text-decoration:none}
+  .btn:hover{background:#0f3f6e}
+  .btn-outline{display:inline-block;background:transparent;color:var(--accent);font-weight:600;font-size:15px;padding:11px 22px;border-radius:4px;text-decoration:none;border:1px solid var(--accent)}
+  .btn-outline:hover{background:#eef3f8}
+  nav .btn{padding:9px 18px;font-size:14.5px}
+  .hero{padding:72px 0 56px}
+  .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+  .hero h1{font-size:38px;line-height:1.22;color:var(--ink);font-weight:700;max-width:640px;margin-bottom:18px}
+  .hero p{font-size:17.5px;max-width:620px;margin-bottom:30px}
+  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+  .facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}
+  .facts-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0}
+  .fact{padding:22px 18px;text-align:center}
+  .fact .n{font-size:19px;font-weight:700;color:var(--ink)}
+  .fact .l{font-size:13.5px;color:var(--muted)}
+  section{padding:60px 0}
   section.soft{background:var(--soft)}
-  h2{font-size:30px;margin-bottom:14px;text-align:center}
-  .sub{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 34px;font-size:17px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-  .card{background:#fff;border:1px solid #e5ece8;border-radius:12px;padding:24px}
-  .card h3{font-size:18px;margin-bottom:8px}
-  .card p{color:var(--muted);font-size:15px}
-  .num{display:inline-block;background:var(--accent);color:#fff;font-weight:800;border-radius:50%;width:30px;height:30px;line-height:30px;text-align:center;margin-bottom:10px}
-  .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;align-items:stretch}
-  .price{background:#fff;border:2px solid #e5ece8;border-radius:12px;padding:28px;text-align:center}
-  .price.hot{border-color:var(--accent)}
-  .price .amt{font-size:36px;font-weight:800;margin:8px 0}
-  .price p{color:var(--muted);font-size:15px}
-  .price .tag{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-  .math{background:var(--ink);color:#fff;border-radius:12px;padding:30px;text-align:center}
-  .math h3{font-size:22px;margin-bottom:10px}
-  .math p{color:#cfd9d3;font-size:16px;max-width:640px;margin:0 auto}
-  .math strong{color:var(--accent2)}
-  .faq{max-width:760px;margin:0 auto}
-  .faq h3{font-size:17px;margin:22px 0 6px}
-  .faq p{color:var(--muted);font-size:15px}
-  .final{text-align:center}
-  .final h2{margin-bottom:10px}
-  .calc{max-width:680px;margin:0 auto;background:#fff;border:2px solid #e5ece8;border-radius:12px;padding:28px;text-align:left}
-  .calc label{display:block;font-weight:700;font-size:15px;margin:18px 0 6px}
+  h2{font-size:27px;color:var(--ink);font-weight:700;margin-bottom:12px}
+  .sub{color:var(--muted);max-width:640px;font-size:16.5px;margin-bottom:36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px 36px}
+  .svc{border-top:2px solid var(--ink);padding-top:16px}
+  .svc h3{font-size:16.5px;color:var(--ink);margin-bottom:6px}
+  .svc p{font-size:15px;color:var(--body)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+  .step .num{font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--accent);text-transform:uppercase;margin-bottom:8px}
+  .step h3{font-size:16.5px;color:var(--ink);margin-bottom:6px}
+  .step p{font-size:15px}
+  .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .price{background:#fff;border:1px solid var(--line);border-radius:6px;padding:28px}
+  .price .tag{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .price .amt{font-size:32px;font-weight:700;color:var(--ink);margin-bottom:10px}
+  .price p{font-size:15px}
+  .note-line{margin-top:22px;font-size:15px;color:var(--muted);max-width:760px}
+  .calc{max-width:680px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:28px}
+  .calc label{display:block;font-weight:600;font-size:15px;color:var(--ink);margin:18px 0 6px}
   .calc label:first-child{margin-top:0}
-  .calc input[type=number]{width:100%;font-size:18px;padding:10px 12px;border:1px solid #c9d4cc;border-radius:8px}
+  .calc input[type=number]{width:100%;font-size:17px;padding:10px 12px;border:1px solid #c4cdd4;border-radius:4px}
   .calc input[type=range]{width:100%;accent-color:var(--accent)}
-  .calc .val{color:var(--accent);font-weight:800}
-  .calc .out{background:var(--soft);border-radius:10px;padding:18px;margin-top:22px}
-  .calc .out p{font-size:16px;margin:6px 0}
-  .calc .out .big{font-size:21px;font-weight:800;color:var(--ink)}
+  .calc .val{color:var(--accent);font-weight:700}
+  .calc .out{background:var(--soft);border-radius:6px;padding:18px;margin-top:22px}
+  .calc .out p{font-size:15.5px;margin:6px 0}
+  .calc .out .big{font-size:19px;font-weight:700;color:var(--ink)}
   .calc .fine{font-size:13px;color:var(--muted);margin-top:12px}
-  footer{padding:28px 0;border-top:1px solid #e5ece8;text-align:center;color:var(--muted);font-size:14px}
-  @media(max-width:640px){.hero h1{font-size:31px}}
+  .faq{max-width:760px}
+  .faq h3{font-size:16.5px;color:var(--ink);margin:24px 0 6px}
+  .faq h3:first-child{margin-top:0}
+  .faq p{font-size:15.5px}
+  .about p{max-width:720px;font-size:16.5px;margin-bottom:14px}
+  .final{text-align:left}
+  .final p{color:var(--muted);max-width:600px;margin-bottom:26px;font-size:16.5px}
+  .contact-line{margin-top:20px;font-size:15px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+  footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer strong{color:var(--ink)}
+  @media(max-width:700px){nav a:not(.btn){display:none}.hero h1{font-size:30px}.hero{padding:48px 0 40px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
+
+<header>
+  <div class="wrap header-in">
     <div class="logo">Follow-Up <span>First</span></div>
-    <a class="cta-btn" href="https://calendly.com/followupfirst/15-minute-fit-call">Book a 15-Minute Fit Call</a>
-  </header>
-</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="https://calendly.com/followupfirst/15-minute-fit-call">Book a Fit Call</a>
+    </nav>
+  </div>
+</header>
 
 <div class="wrap hero">
-  <h1>Your next job already called.<br><em>Did anyone follow up?</em></h1>
-  <p>Follow-Up First is a revenue recovery agency for roofing, HVAC and plumbing companies across Canada. Most of them don’t lose work on price. They lose it in the hours after the quote — when nobody calls back, and the customer books whoever answered first. We install a follow-up system in your business that answers every inquiry in under a minute, chases every open quote, and wakes up the old quotes you’ve already given up on.</p>
-  <a class="cta-btn" href="https://calendly.com/followupfirst/15-minute-fit-call">Book a 15-Minute Fit Call</a>
-  <div class="note">Canadian businesses · No contracts on leads · No per-lead fees · One flat price</div>
+  <div class="eyebrow">Revenue Recovery · Canada</div>
+  <h1>Your next job already called. Did anyone follow up?</h1>
+  <p>Follow-Up First is a revenue recovery agency for roofing, HVAC and plumbing companies across Canada. Most lost work isn't lost on price — it's lost in the hours after the quote, when nobody calls back and the customer books whoever responded first. We install and operate a follow-up system in your business that answers every inquiry in under a minute, follows up every open quote, and reactivates the quotes you've already written off.</p>
+  <div class="actions">
+    <a class="btn" href="https://calendly.com/followupfirst/15-minute-fit-call">Book a 15-Minute Fit Call</a>
+    <a class="btn-outline" href="#process">See How It Works</a>
+  </div>
 </div>
 
-<div class="strip">One recovered roofing or HVAC job is worth <strong>$5,000–$15,000</strong>. Our whole system costs less than one job.</div>
+<div class="facts">
+  <div class="wrap facts-in">
+    <div class="fact"><div class="n">Under 60 seconds</div><div class="l">First response to every new inquiry</div></div>
+    <div class="fact"><div class="n">24 / 7</div><div class="l">Coverage, including evenings and weekends</div></div>
+    <div class="fact"><div class="n">Weekly</div><div class="l">Written report on activity and open-quote value</div></div>
+    <div class="fact"><div class="n">30 days</div><div class="l">Notice to cancel the monthly service</div></div>
+  </div>
+</div>
 
-<section>
+<section id="services">
   <div class="wrap">
-    <h2>The system that never forgets a lead</h2>
-    <p class="sub">You don’t have a lead problem. You have a follow-up problem. This is the machine that fixes it — running 24/7, whether you’re on a roof, under a furnace, or at home with your family.</p>
+    <h2>Services</h2>
+    <p class="sub">One system, installed in your business and run for you. It covers the follow-up work that decides who gets the job.</p>
     <div class="grid">
-      <div class="card"><div class="num">1</div><h3>Instant response, 24/7</h3><p>Every new inquiry gets a first reply in under a minute — after hours, weekends, holidays. First to respond wins the job most of the time.</p></div>
-      <div class="card"><div class="num">2</div><h3>Missed-call text-back</h3><p>Miss a call and the customer instantly gets a text from your business — so they text you back instead of dialling your competitor next.</p></div>
-      <div class="card"><div class="num">3</div><h3>Quote chasing until it closes</h3><p>Every open quote gets followed up on a set schedule until it’s a yes, a no, or a booked job. No quote quietly dies in a drawer again.</p></div>
-      <div class="card"><div class="num">4</div><h3>Old-quote reactivation</h3><p>We go through the quotes and inquiries already sitting in your system and wake up the ones that can still become jobs. Found money — you already paid to earn it once.</p></div>
-      <div class="card"><div class="num">5</div><h3>Review requests</h3><p>Happy customers get asked for a Google review at exactly the right moment, so the next customer in your town finds you first.</p></div>
-      <div class="card"><div class="num">6</div><h3>Weekly money report</h3><p>One page, every week: inquiries in, follow-ups done, appointments booked, and the dollar value of quotes still open. You always know what it made you.</p></div>
+      <div class="svc"><h3>Instant lead response</h3><p>Every new inquiry receives a first reply in under a minute — after hours, weekends and holidays included. The first company to respond wins the job most of the time.</p></div>
+      <div class="svc"><h3>Missed-call text-back</h3><p>When a call is missed, the customer immediately receives a text from your business, so the conversation continues with you instead of moving to the next company on the list.</p></div>
+      <div class="svc"><h3>Quote follow-up</h3><p>Every open quote is followed up on a set schedule until it becomes a booked job or a clear no. No quote is left to go quiet.</p></div>
+      <div class="svc"><h3>Old-quote reactivation</h3><p>We work through the quotes and inquiries already sitting in your system and re-engage the ones that can still become work.</p></div>
+      <div class="svc"><h3>Review requests</h3><p>Completed customers are asked for a Google review at the right moment, building the rating the next customer in your area will check first.</p></div>
+      <div class="svc"><h3>Weekly reporting</h3><p>One page, every week: inquiries received, follow-ups completed, appointments booked, and the dollar value of quotes still open.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="soft" id="process">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">A short, defined process. You always know what happens next and what it costs.</p>
+    <div class="steps">
+      <div class="step"><div class="num">Step 1</div><h3>Fit call — 15 minutes</h3><p>We look at how your inquiries are handled today and tell you honestly whether the system pays for itself in your business. If it doesn't, we'll say so.</p></div>
+      <div class="step"><div class="num">Step 2</div><h3>Build</h3><p>We build your follow-up system: instant response, missed-call text-back, quote follow-up and your first old-quote reactivation campaign.</p></div>
+      <div class="step"><div class="num">Step 3</div><h3>Run</h3><p>The system operates 24/7. Every lead answered, every quote followed up, with a written report to you each week.</p></div>
+      <div class="step"><div class="num">Step 4</div><h3>Review</h3><p>The weekly report shows plainly what the system did. The monthly service continues only while it earns its place — cancel with 30 days' notice.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <p class="sub">One flat price. We don't charge per lead, and there are no per-lead fees or long-term contracts.</p>
+    <div class="price-grid">
+      <div class="price"><div class="tag">Setup</div><div class="amt">$2,500</div><p><strong>One-time.</strong> We build your follow-up system: instant response, missed-call text-back, quote follow-up and your first old-quote reactivation campaign.</p></div>
+      <div class="price"><div class="tag">Monthly Service</div><div class="amt">$2,500<span style="font-size:17px;color:var(--muted)">/month</span></div><p><strong>The system runs for you, 24/7.</strong> Every lead answered, every quote followed up, weekly reporting included. Cancel with 30 days' notice.</p></div>
+      <div class="price"><div class="tag">Reactivation Share</div><div class="amt">20%</div><p><strong>Of revived old quotes only.</strong> When work you had written off becomes paid jobs, we take 20% of that revenue. If nothing is revived, this costs nothing.</p></div>
+    </div>
+    <p class="note-line">For context: an average roof replacement is about $10,000 and an average furnace or A/C job about $6,000. The monthly service is covered by less than one recovered job a month.</p>
   </div>
 </section>
 
 <section class="soft">
   <div class="wrap">
-    <h2>Simple pricing. One job covers it.</h2>
-    <p class="sub">We don’t charge per lead — neither of us knows how many you’ll get, and you shouldn’t have to watch a counter. You pay for the system and the result.</p>
-    <div class="price-grid">
-      <div class="price"><div class="tag">Step 1 — Build</div><div class="amt">$2,500</div><p><strong>System setup, paid once.</strong> We build your follow-up machine: instant response, missed-call text-back, quote chasing and your first old-quote reactivation campaign.</p></div>
-      <div class="price hot"><div class="tag">Step 2 — Run</div><div class="amt">$2,500<span style="font-size:18px">/mo</span></div><p><strong>The system runs for you, 24/7.</strong> Every lead answered, every quote chased, weekly money report. Cancel with 30 days’ notice.</p></div>
-      <div class="price"><div class="tag">Step 3 — Found Money</div><div class="amt">20%</div><p><strong>Of revived old quotes only.</strong> When work you’d written off turns into paid jobs, we take 20% of that found money. If it doesn’t revive, you don’t pay this at all.</p></div>
-    </div>
-    <div style="height:18px"></div>
-    <div class="math"><h3>Do the math your way</h3><p>Average roof replacement: <strong>~$10,000</strong>. Average furnace or A/C job: <strong>~$6,000</strong>. If this system books you <strong>one extra job a month</strong>, it has paid for itself — everything after that is profit you were already losing.</p></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Built for businesses where one job is worth thousands</h2>
-    <p class="sub">Roofing · HVAC · Plumbing · Dental · Med spas · Car dealerships — if a single customer is worth $3,000 or more, follow-up is the cheapest money you’ll ever make.</p>
-    <div class="faq">
-      <h3>“I don’t get that many leads.”</h3>
-      <p>That’s exactly why each one matters. When leads are scarce, losing even two a month to slow follow-up is the most expensive problem in the business — and the cheapest to fix.</p>
-      <h3>“Will it work with how I run things now?”</h3>
-      <p>Yes. We need three things: your list of past quotes, one place your new inquiries land, and a way to book appointments. We handle the rest, with the least access possible — never your bank, never your personal passwords.</p>
-      <h3>“What if it doesn’t book me work?”</h3>
-      <p>Then don’t keep it. The monthly service cancels with 30 days’ notice, and the weekly report shows you plainly what it did. No long contract holding you hostage.</p>
-      <h3>“Who actually does the work?”</h3>
-      <p>The system does the chasing — that’s the point. Real people set it up, watch it, and report to you every week.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
     <h2>Run your own numbers</h2>
-    <p class="sub">Three numbers, plain math. This is what slow follow-up is costing you — and what even a small recovery is worth.</p>
+    <p class="sub">Three numbers and plain math — what slow follow-up costs, and what a modest recovery is worth.</p>
     <div class="calc">
       <label for="q">Quotes you send in a month</label>
       <input type="number" id="q" value="30" min="0" step="1">
@@ -135,27 +161,57 @@
       <label for="c">Quotes that never get a proper follow-up: <span class="val" id="cv">50%</span></label>
       <input type="range" id="c" value="50" min="0" max="100" step="5">
       <div class="out">
-        <p>Quotes going cold every month: <span class="big" id="cold">$0</span></p>
-        <p>If we revive just <strong>1 in 10</strong> of them: <span class="big" id="rev">$0</span> a month — <span class="big" id="revy">$0</span> a year.</p>
+        <p>Value of quotes going cold every month: <span class="big" id="cold">$0</span></p>
+        <p>If just <strong>1 in 10</strong> of them were revived: <span class="big" id="rev">$0</span> a month — <span class="big" id="revy">$0</span> a year.</p>
         <p id="payline">Our system is $2,500 a month. It pays for itself if it recovers less than one average job a month.</p>
       </div>
-      <p class="fine">This is plain math using your numbers, not a promise. On the fit call, we run it with your real ones — and if it doesn’t pay for itself in your business, we’ll tell you.</p>
+      <p class="fine">This is plain math using your numbers, not a promise. On the fit call, we run it with your real ones — and if it doesn't pay for itself in your business, we'll tell you.</p>
     </div>
   </div>
 </section>
 
-<section class="soft final">
+<section id="faq">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <p class="sub">For businesses where one job is worth thousands — roofing, HVAC, plumbing, dental, med spas and dealerships.</p>
+    <div class="faq">
+      <h3>"I don't get that many leads."</h3>
+      <p>That's exactly why each one matters. When leads are scarce, losing even two a month to slow follow-up is the most expensive problem in the business — and the cheapest to fix.</p>
+      <h3>"Will it work with how I run things now?"</h3>
+      <p>Yes. We need three things: your list of past quotes, one place your new inquiries land, and a way to book appointments. We work with the least access possible — never your bank, never your personal passwords.</p>
+      <h3>"What if it doesn't book me work?"</h3>
+      <p>Then don't keep it. The monthly service cancels with 30 days' notice, and the weekly report shows you plainly what it did. No long contract.</p>
+      <h3>"Who actually does the work?"</h3>
+      <p>The system does the follow-up — that's the point. Real people set it up, monitor it, and report to you every week.</p>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap about">
+    <h2>About Follow-Up First</h2>
+    <p>Follow-Up First is a Canadian revenue recovery agency based in Ontario and serving businesses across Canada. We work with a small number of clients in trades and services where a single job is worth thousands of dollars, and where follow-up — not lead generation — is where the money is lost.</p>
+    <p>Our position is simple: most of our clients don't need more leads. They need the leads they already paid for to be answered quickly and followed up properly. That's the work we do.</p>
+  </div>
+</section>
+
+<section class="final">
   <div class="wrap">
     <h2>Find out what your cold quotes are worth</h2>
-    <p class="sub">A 15-minute call. We’ll look at how your inquiries are handled today and tell you honestly whether this pays for itself in your business. If it doesn’t, we’ll say so.</p>
-    <a class="cta-btn" href="https://calendly.com/followupfirst/15-minute-fit-call">Book a 15-Minute Fit Call</a>
-    <p style="margin-top:16px;color:var(--muted);font-size:15px">info@followupfirst.ca · (226) 773-3404</p>
+    <p>A 15-minute call. We'll look at how your inquiries are handled today and tell you honestly whether this pays for itself in your business.</p>
+    <a class="btn" href="https://calendly.com/followupfirst/15-minute-fit-call">Book a 15-Minute Fit Call</a>
+    <div class="contact-line">info@followupfirst.ca · (226) 773-3404 · 2375 Tecumseh Rd W, Ste 1 #1287, Windsor, ON N9B 1W2</div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">Follow-Up First · Based in Ontario, serving businesses across Canada · info@followupfirst.ca · (226) 773-3404</div>
+  <div class="wrap cols">
+    <div><strong>Follow-Up First</strong><br>Revenue recovery agency · Based in Ontario, serving businesses across Canada</div>
+    <div>info@followupfirst.ca<br>(226) 773-3404</div>
+    <div>2375 Tecumseh Rd W, Ste 1 #1287<br>Windsor, ON N9B 1W2</div>
+  </div>
 </footer>
+
 <script>
 (function(){
   var q=document.getElementById('q'),v=document.getElementById('v'),c=document.getElementById('c'),
